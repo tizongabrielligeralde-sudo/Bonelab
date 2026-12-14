@@ -1,0 +1,8 @@
+{
+  "name": "VRHandGame.Editor",
+  "rootNamespace": "VRHandGame.Editor",
+  "references": [ "VRHandGame.Runtime" ],
+  "includePlatforms": [ "Editor" ],
+  "excludePlatforms": [],
+  "autoReferenced": true
+}
