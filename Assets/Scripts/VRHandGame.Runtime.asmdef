@@ -1,0 +1,13 @@
+{
+  "name": "VRHandGame.Runtime",
+  "rootNamespace": "VRHandGame",
+  "references": [
+    "Unity.InputSystem",
+    "Unity.XR.Management",
+    "UnityEngine.UI"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "autoReferenced": true
+}
